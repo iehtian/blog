@@ -1,6 +1,6 @@
 ---
 title: HTML 列表、表格、表单与字符实体
-date: 2025.06.05
+date: 2025-06-05
 updated:
 tags: [HTML, 列表, 表格, 表单, 字符实体]
 categories: [HTML]

@@ -4,6 +4,7 @@ date: 2025-11-14
 updated: 2025-11-14
 tags: [uv, Python, 包管理, 虚拟环境, 依赖管理]
 categories: Python
+keywords: uv, Python, 包管理, 虚拟环境, 依赖管理, pyproject.toml, uv sync, uv run, Astral
 comments: true
 toc: true
 toc_number: true

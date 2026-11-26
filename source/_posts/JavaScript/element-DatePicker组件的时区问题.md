@@ -1,3 +1,4 @@
+---
 title: element DatePicker组件的时区问题
 tags: [Vue3, Element-Plus, DatePicker, 时区, 日期处理]
 comments: true
@@ -16,8 +17,8 @@ noticeOutdate: false
 date: 2025-12-19 21:57:31
 updated: 2025-12-19 22:07:53
 categories:
-	- 前端
-	- Vue
+  - 前端
+  - Vue
 keywords: Element Plus, DatePicker, 时区, value-format, format, YYYY-MM-DD
 description: 使用 Element(Plus) DatePicker 选择日期时，因时区导致后端收到的日期偏移的问题与解决方案，推荐以纯日期字符串传输规避时区。
 top_img:

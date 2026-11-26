@@ -1,6 +1,6 @@
 ---
 title: C++类的隐式类型转换
-tags: []
+tags: [C++, 类型转换, 转换运算符]
 comments: true
 toc: true
 toc_number: true
@@ -16,9 +16,9 @@ abcjs: false
 noticeOutdate: false
 date: 2026-01-15 20:29:31
 updated: 2026-01-28 20:38:57
-categories:
-keywords:
-description:
+categories: [C++]
+keywords: C++, 隐式类型转换, 转换运算符, operator int, operator bool, 类型转换
+description: 类中通过 operator ty() const 转换运算符实现隐式类型转换，目标类型由赋值、函数参数、运算符等上下文决定。
 top_img:
 cover: https://picsum.photos/id/103/800/450
 copyright_author_href:

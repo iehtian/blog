@@ -1,11 +1,11 @@
 ---
 title: systemd
-date: 2025.06.04
-updated: 2025.06.04
-tags: 
-categories: 
-keywords:
-description: linux
+date: 2025-06-04
+updated: 2025-06-04
+tags: [linux, systemd, systemctl]
+categories: linux
+keywords: systemd, systemctl, 服务管理, unit, 单元文件, 开机自启, 命令参数
+description: systemctl 完整参数速查：全局选项、单元管理、系统管理等命令的分类整理。
 top_img: 
 comments: true
 cover: https://picsum.photos/id/133/800/450

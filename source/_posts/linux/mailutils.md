@@ -1,10 +1,10 @@
 ---
 title: 使用 mailutils 配合 Postfix 通过 QQ SMTP 发送邮件
-date: 2025.10.12
+date: 2025-10-12
 updated:
 tags: [linux]
-categories:
-keywords:
+categories: linux
+keywords: mailutils, Postfix, QQ SMTP, 发送邮件, TLS, SASL, relayhost, 授权码
 description: 本文演示在 Debian/Ubuntu 上通过 Postfix 使用 QQ SMTP 发送邮件的基础配置。
 top_img:
 comments: true

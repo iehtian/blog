@@ -1,6 +1,6 @@
 ---
 title: CSS 复合选择器、Emmet 缩写与背景属性
-date: 2025.06.06
+date: 2025-06-06
 updated:
 tags: [CSS, 复合选择器, 伪类, 属性选择器, Emmet, 背景]
 categories: [CSS]

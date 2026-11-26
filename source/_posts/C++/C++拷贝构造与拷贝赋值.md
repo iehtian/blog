@@ -1,6 +1,6 @@
 ---
 title: C++拷贝构造与拷贝赋值
-tags: []
+tags: [C++, 拷贝构造, 拷贝赋值, 智能指针]
 comments: true
 toc: true
 toc_number: true
@@ -16,9 +16,9 @@ abcjs: false
 noticeOutdate: false
 date: 2026-01-15 20:18:54
 updated: 2026-01-28 20:38:57
-categories:
-keywords:
-description:
+categories: [C++]
+keywords: C++, 拷贝构造函数, 拷贝赋值运算符, 浅拷贝, 深拷贝, = delete, smart_ptr
+description: 以 smart_ptr 为例说明拷贝构造与拷贝赋值的默认浅拷贝行为、指针成员重复释放导致的崩溃，以及用 = delete 禁用拷贝。
 top_img:
 cover: https://picsum.photos/id/101/800/450
 copyright_author_href:

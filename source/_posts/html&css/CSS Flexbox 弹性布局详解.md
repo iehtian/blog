@@ -1,7 +1,7 @@
 ---
 title: CSS Flexbox 弹性布局详解
-date: 2025.06.11
-updated: 2025.06.11
+date: 2025-06-11
+updated: 2025-06-11
 tags: [CSS, Flexbox, 布局]
 categories: [CSS]
 keywords: CSS, Flexbox, 弹性布局, justify-content, align-items, flex-direction, flex

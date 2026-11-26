@@ -1,7 +1,7 @@
 ---
 title: CSS 移动端适配：媒体查询、rem 与 vw/vh
-date: 2025.06.14
-updated: 2025.06.14
+date: 2025-06-14
+updated: 2025-06-14
 tags: [CSS, 移动端适配, 媒体查询, rem, 响应式]
 categories: [CSS]
 keywords: CSS, 移动端适配, 响应式, 媒体查询 media query, rem, vw, vh

@@ -1,11 +1,11 @@
 ---
 title: socat
-date: 2025.06.06
-updated: 2025.06.06
-tags: [linux]
-categories: 
-keywords:
-description:
+date: 2025-06-06
+updated: 2025-06-06
+tags: [linux, socat, 端口转发]
+categories: linux
+keywords: socat, 端口转发, TCP, UDP, 中继, 代理, 网络调试
+description: socat 的安装方法与基本语法速查，含 TCP 端口转发、中继、代理等常用示例。
 top_img: 
 comments: true
 cover: https://picsum.photos/id/132/800/450

@@ -4,6 +4,7 @@ date: 2025-11-13
 updated: 2025-11-13
 tags: [Wakapi, WakaTime, Docker, 开发效率]
 categories: DevOps
+keywords: Wakapi, WakaTime, Docker, Docker Compose, 本地部署, 编程时间统计, 持久化, 备份
 comments: true
 toc: true
 toc_number: true

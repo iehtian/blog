@@ -1,6 +1,6 @@
 ---
 title: pgsql创建病人表和病例表
-tags: []
+tags: [PostgreSQL, SQL, 建表]
 comments: true
 toc: true
 toc_number: true
@@ -16,9 +16,9 @@ abcjs: false
 noticeOutdate: false
 date: 2025-12-12 20:03:17
 updated: 2025-12-12 21:53:44
-categories:
-keywords:
-description:
+categories: 数据库
+keywords: PostgreSQL, pgsql, CREATE TABLE, 外键, CHECK 约束, 级联删除, 索引, COMMENT ON
+description: PostgreSQL 创建病人表与病例表的完整 SQL：自增主键、外键级联删除、CHECK 约束、索引与表/列注释。
 top_img:
 cover: https://picsum.photos/id/111/800/450
 copyright_author_href:

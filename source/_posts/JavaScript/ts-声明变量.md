@@ -1,8 +1,8 @@
 ---
 title: ts 声明变量
 tags:
-	- TypeScript
-	- 变量
+  - TypeScript
+  - 变量
 comments: true
 toc: true
 toc_number: true
@@ -19,7 +19,7 @@ noticeOutdate: false
 date: 2025-12-11 23:34:25
 updated: 2025-12-12 19:25:57
 categories:
-	- TypeScript
+  - TypeScript
 keywords: ts, typescript, 变量, 声明
 description: 在已经熟悉 JavaScript 的前提下，快速回顾 TypeScript 中变量声明的主要差异和写法。
 top_img:

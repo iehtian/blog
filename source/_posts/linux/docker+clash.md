@@ -1,11 +1,11 @@
 ---
 title: docker + clash
-date: 2025.06.09
-updated: 2025.06.09
-tags: 
-categories: 
-keywords:
-description: linux
+date: 2025-06-09
+updated: 2025-06-09
+tags: [Docker, Clash, Privoxy, 代理]
+categories: linux
+keywords: Docker, Clash, Privoxy, HTTP 代理, SOCKS5, systemd, 镜像拉取
+description: 通过 Privoxy 将 Clash 的 SOCKS5 代理转为 HTTP 代理，并以 systemd drop-in 方式为 Docker 守护进程配置代理，解决镜像拉取问题。
 top_img: 
 comments: true
 cover: https://picsum.photos/id/130/800/450

@@ -1,6 +1,6 @@
 ---
 title: CSS 选择器与字体、文本、背景样式
-date: 2025.06.06
+date: 2025-06-06
 updated:
 tags: [CSS, 选择器, 字体, 文本样式, 背景, 显示模式]
 categories: [CSS]

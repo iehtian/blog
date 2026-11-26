@@ -1,7 +1,7 @@
 ---
 title: CSS 定位、过渡与透明度
-date: 2025.06.12
-updated: 2025.06.12
+date: 2025-06-12
+updated: 2025-06-12
 tags: [CSS, 定位, 过渡, 透明度, 垂直对齐, 光标]
 categories: [CSS]
 keywords: CSS, 定位 position, z-index, CSS 精灵, vertical-align, 过渡 transition, 透明度 opacity, 光标 cursor

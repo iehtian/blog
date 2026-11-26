@@ -1,6 +1,6 @@
 ---
 title: HTML 常用标签：标题、段落、图像、链接与音视频
-date: 2025.06.05
+date: 2025-06-05
 updated:
 tags: [HTML, 标题, 段落, 图像, 超链接, 音视频]
 categories: [HTML]

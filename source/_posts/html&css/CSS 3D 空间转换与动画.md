@@ -1,7 +1,7 @@
 ---
 title: CSS 3D 空间转换与动画
-date: 2025.06.14
-updated: 2025.06.14
+date: 2025-06-14
+updated: 2025-06-14
 tags: [CSS, 3D变换, 动画, keyframes]
 categories: [CSS]
 keywords: CSS, 3D 转换, perspective, transform-style, translate3d, rotate3d, 动画 animation, keyframes

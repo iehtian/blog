@@ -1,7 +1,7 @@
 ---
 title: CSS 平面转换与颜色渐变
-date: 2025.06.14
-updated: 2025.06.14
+date: 2025-06-14
+updated: 2025-06-14
 tags: [CSS, transform, 渐变]
 categories: [CSS]
 keywords: CSS, transform, translate, rotate, scale, 平面转换, 线性渐变, 径向渐变
