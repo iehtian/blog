@@ -28,7 +28,6 @@ keywords:
   - defineProps
   - 运行时声明
   - 类型声明
-  - withDefaults
 description: "Vue 3 中 defineProps 的三种声明写法（数组、对象、类型声明）及核心区别对比，以及默认值、解构与响应式等使用要点。"
 top_img:
 cover: https://picsum.photos/id/119/800/450
@@ -41,7 +40,7 @@ copyright_info:
 
 ## 1. 三种声明写法
 
-三种写法能力逐级递增：数组语法只能声明名字，对象语法提供完整的运行时校验，类型声明把校验提前到编译期。选择的核心依据是「是否用 TS」和「是否需要运行时校验」。
+三种写法能力逐级递增：数组语法只能声明名字，对象语法提供完整的运行时校验，类型声明把校验提前到编译期。选择的核心依据是「是否用 TS」和「是否需要运行时校验」。当前主流：TS 项目用类型声明（Vue 3.5 起配合解构默认值，见 3.1），非 TS 项目用对象语法；数组语法基本只见于旧代码。
 
 ### 1.1 数组语法
 
@@ -71,7 +70,13 @@ const props = defineProps({
 
 ### 1.3 基于类型的声明
 
-只传类型参数，编译期生成对应的运行时声明，校验提前到编译期，编辑器内即时报错：
+只传类型参数，编译期生成对应的运行时声明，校验提前到编译期，编辑器内即时报错。类型参数可直接内联类型字面量，无需先定义 interface：
+
+```ts
+const props = defineProps<{ title: string; count?: number }>()
+```
+
+字段较多或类型需要复用时，再单独定义 interface/type 传入，两者等价：
 
 ```ts
 interface Props {
@@ -79,15 +84,13 @@ interface Props {
   count?: number
 }
 
-const props = withDefaults(defineProps<Props>(), {
-  count: 0
-})
+const props = defineProps<Props>()
 ```
 
-- 适用：TS 项目的默认选择，类型提示与可读性最好
-- 可选字段用 `?` 标记，默认值由 `withDefaults` 第二个参数补齐
+- 适用：TS 项目的默认选择，类型提示与可读性最好，是当前主流写法
+- 可选字段用 `?` 标记
 - 局限：不支持 `validator`，无法在运行时做自定义校验
-- Vue 3.3 起支持导入的类型，不再要求类型必须写在本文件内
+- 演进：Vue 3.2 随 `<script setup>` 引入，最初类型参数只能写在本文件内；3.3 起支持导入的类型；3.5 起响应式解构稳定（见 3.1），默认值直接写在解构中，成为当前推荐的完整形态
 
 ## 2. 三种写法的核心区别
 
@@ -95,7 +98,7 @@ const props = withDefaults(defineProps<Props>(), {
 | --- | --- | --- | --- |
 | 是否需要 TS | 否 | 否 | 是 |
 | 校验能力 | 无 | 运行时校验 | 编译期类型检查 |
-| 默认值 | 不支持 | `default` 选项 | `withDefaults` |
+| 默认值 | 不支持 | `default` 选项 | 不支持 |
 | 自定义校验 | 不支持 | 支持 `validator` | 不支持 |
 | 复杂类型表达 | 无法表达 | 需 `PropType<T>` 辅助 | 直接用 interface/type |
 
@@ -124,7 +127,7 @@ const doubleCount = computed(() => props.count * 2)
 ### 3.1 解构与响应式
 
 - Vue 3.4 及之前：直接解构会丢失响应性，需用 `toRefs(props)`
-- Vue 3.5+：响应式 props 解构（Reactive Props Destructure）已稳定，直接解构保持响应式，且可用解构默认值替代 `withDefaults`
+- Vue 3.5+：响应式 props 解构（Reactive Props Destructure）已稳定，直接解构保持响应式，默认值可直接写在解构里
 
 ```ts
 // Vue 3.4 及之前
@@ -133,6 +136,8 @@ const { title } = toRefs(props)
 // Vue 3.5+：保持响应式，默认值直接写在解构里
 const { title, count = 0 } = defineProps<{ title: string; count?: number }>()
 ```
+
+- 需要完整 props 对象的场合（`watch(props)`、整体透传给子组件等）仍用不解构形态 `const props = defineProps<Props>()`
 
 ## 4. 常见注意事项
 
